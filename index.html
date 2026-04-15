@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Congratulations Graduate!</title>
+
+  <!-- Confetti Library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #1e3c72, #2a5298);
+      color: #fff;
+      text-align: center;
+    }
+
+    .container {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-weight: normal;
+      margin-bottom: 30px;
+      color: #f0f0f0;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+    }
+
+    .highlight {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin-top: 20px;
+      color: #ffd700;
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 1rem;
+      color: #ddd;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 25px;
+      background: #ffd700;
+      color: #000;
+      text-decoration: none;
+      border-radius: 25px;
+      font-weight: bold;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎓 Congratulations! Joshua Wesly</h1>
+    <h2>To My Brother</h2>
+
+    <div class="card">
+      <p>
+        Today marks a proud and unforgettable milestone in your life.
+      </p>
+
+      <p>
+        This graduation is not just the end of one journey, but the beginning of something even greater.
+      </p>
+
+      <p class="highlight">
+        Wishing you all the success, happiness, and blessings in the world!
+      </p>
+
+      <p>
+        May this new chapter bring you endless opportunities, growth, and joy.
+        Keep dreaming big and achieving even bigger.
+      </p>
+
+      <p class="highlight">
+        Congratulations once again! 🎉
+      </p>
+
+      <div class="btn" onclick="celebrate()">🎉 Celebrate Your Success</div>
+    </div>
+
+    <div class="footer">
+      Made with ❤️ by your loving sibling
+    </div>
+  </div>
+
+  <!-- Background Music -->
+  <audio id="bgMusic">
+    <source src="https://www.bensound.com/bensound-music/bensound-happyrock.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    function celebrate() {
+      // Play music
+      const music = document.getElementById("bgMusic");
+      music.play();
+
+      // Confetti burst
+      confetti({
+        particleCount: 150,
+        spread: 100,
+        origin: { y: 0.6 }
+      });
+
+      // Extra bursts for effect
+      setTimeout(() => {
+        confetti({ particleCount: 100, spread: 120 });
+      }, 300);
+
+      setTimeout(() => {
+        confetti({ particleCount: 120, spread: 140 });
+      }, 600);
+    }
+  </script>
+</body>
+</html>
